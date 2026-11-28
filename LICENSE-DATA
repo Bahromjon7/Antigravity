@@ -1,0 +1,19 @@
+Dataset license notice — CC0-1.0
+
+The original synthetic seed data in
+src/uzbek_ai_eval/data/seed-v0.1.jsonl is offered under the Creative Commons
+CC0 1.0 Universal public-domain dedication, to the extent rights exist and
+may be waived. This includes its prompts, expected answers, rationales,
+and descriptive metadata.
+
+Official legal code:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Plain-language deed (not a substitute for the legal code):
+https://creativecommons.org/publicdomain/zero/1.0/
+
+This file is a license notice, not a reproduction or replacement of the
+CC0 legal code. No warranty, independent human validation, or fitness for
+any particular evaluation purpose is claimed. Software source code is
+covered by the separate LICENSE file. Refer to docs/DATASET_CARD.md for
+provenance, limitations, and evaluation-integrity guidance.
